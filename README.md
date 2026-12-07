@@ -1,20 +1,22 @@
-# Sprawozdanie 4 - Modelowanie Homologiczne
+# 4 - Homology Modeling
 
-## Zestaw 1 homologów
+This project covers homology modeling workflows and generated structural models across two sets of homolog templates.
+
+## Homolog Set 1
 - ('4AE6', '5X3F', '3J4Q')
 
-### Pliki dla zestawu 1:
-- alignment1.fa - zawiera sekwencje wszystkich użytych homologów w zestawie oraz sekwencję referencyjną
-- msa1.pir - plik w formacie pir podawany na wejście do programu scriptmsa1.py
-- model1.pdb - wygenerowany plik pdb z mniejszą wartością Modeller Objective Function
-- model1_highMOF.pdb - wygenerowany plik pdb z większą wartością Modeller Objective Function
+### Files for Set 1:
+- `alignment1.fa` - contains sequences of all homologs used in the set along with the reference sequence
+- `msa1.pir` - PIR-formatted file passed as input to `scriptmsa1.py`
+- `model1.pdb` - generated PDB file with a lower Modeller Objective Function value
+- `model1_highMOF.pdb` - generated PDB file with a higher Modeller Objective Function value
 
-## Zestaw 2 homologów
+## Homolog Set 2
 - ('6Y05', '4WIH', '1CTP', '6F14', '3J4Q', '2F7E')
 
-### Pliki dla zestawu 2:
-- alignment2.fa - zawiera sekwencje wszystkich użytych homologów w zestawie oraz sekwencję referencyjną
-- msa2.pir - plik w formacie pir podawany na wejście do programu scriptmsa1.py
-- model2.pdb - wygenerowany plik pdb z mniejszą wartością Modeller Objective Function
-- model2_highMOF.pdb - wygenerowany plik pdb z większą wartością Modeller Objective Function
+### Files for Set 2:
+- `alignment2.fa` - contains sequences of all homologs used in the set along with the reference sequence
+- `msa2.pir` - PIR-formatted file passed as input to `scriptmsa1.py`
+- `model2.pdb` - generated PDB file with a lower Modeller Objective Function value
+- `model2_highMOF.pdb` - generated PDB file with a higher Modeller Objective Function value
 
